@@ -1,4 +1,4 @@
-```markdown
+
 # Vehicle Crash Severity Prediction
 
 A data science project to analyze and predict the severity of vehicle crashes using machine learning. This repository contains the dataset, analysis code, and trained models to identify key factors contributing to crash outcomes.
