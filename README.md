@@ -37,7 +37,7 @@ This project is built using Python and several key data science libraries:
 
 ## Getting Started
 
-Follow these instructions to set up the project on your local machine for development and testing purposes [5, 7].
+Follow these instructions to set up the project on your local machine for development and testing purposes.
 
 ### Prerequisites
 
@@ -49,12 +49,12 @@ Install all the requirements using `pip install -r requirements.txt`
 
 1.  **Clone the repository**
     ```
-    git clone https://github.com/your_username/your_repository.git
+    git clone https://github.com/rikkicoder/crash-prediction-analysis.git
     ```
 
 2.  **Navigate to the project directory**
     ```
-    cd your_repository
+    cd crash-prediction-analysis
     ```
 
 3.  **Install the required packages**
@@ -65,20 +65,20 @@ Install all the requirements using `pip install -r requirements.txt`
 ---
 
 
-To run the analysis and train the models, launch Jupyter Lab or Jupyter Notebook and open the `ML_project_final.ipynb` file [2].
+To run the analysis and train the models, launch Jupyter Lab or Jupyter Notebook and open the `ML_project_final.ipynb` file.
 
 ```
 jupyter lab
 ```
-You can then run the cells in the notebook sequentially to see the entire process, from data loading to model evaluation [5].
+You can then run the cells in the notebook sequentially to see the entire process, from data loading to model evaluation.
 
 ---
 
 ## Dataset
 
-The project uses the `Data-Sheet-Sheet1-1.csv` dataset, which contains information about various vehicle crashes [1].
+The project uses the `Data-Sheet-Sheet1-1.csv` dataset, which contains information about various vehicle crashes.
 
-**Key columns in the dataset include** [1, 8]:
+**Key columns in the dataset include**:
 *   `Crash_Severity`: The target variable (Minor injury, Major injury, Fatal crash).
 *   `Vehicle_Speed`: The speed of the vehicle at the time of the crash.
 *   `Crash_Time`: The hour of the day when the crash occurred.
@@ -93,9 +93,9 @@ The project uses the `Data-Sheet-Sheet1-1.csv` dataset, which contains informati
 
 ## Methodology
 
-The project follows a standard data science workflow [5]:
+The project follows a standard data science workflow:
 1.  **Data Loading and Exploration**: The dataset is loaded using Pandas, and an initial exploratory data analysis (EDA) is performed to understand distributions and relationships.
-2.  **Data Preprocessing**: Categorical features like `Gender`, `Road_Type`, and `Crash_Type` are handled using one-hot encoding [2].
+2.  **Data Preprocessing**: Categorical features like `Gender`, `Road_Type`, and `Crash_Type` are handled using one-hot encoding.
 3.  **Model Training**: Several classification models are trained on the preprocessed data to predict `Crash_Severity`. The models include:
     *   Random Forest Classifier
     *   Gradient Boosting Classifier
@@ -109,6 +109,4 @@ The project follows a standard data science workflow [5]:
 
 ## Authors
 
-*   **Thota Rithvik** - *Project Lead* 
-
-```
+*   **Thota Rithvik** - *Project Lead*
